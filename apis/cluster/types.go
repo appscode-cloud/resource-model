@@ -102,6 +102,9 @@ type ImportOptions struct {
 	// OfflineLicense is a raw PEM encoded license for the cluster being imported.
 	// Offline installers can't reach the licensor, so the license is supplied by the user.
 	OfflineLicense string `json:"offlineLicense,omitempty"`
+	// ConfigSyncerLicense is a raw PEM encoded config-syncer license for the cluster being imported.
+	// It is optional; OfflineLicense does not cover config-syncer.
+	ConfigSyncerLicense string `json:"configSyncerLicense,omitempty"`
 }
 
 type ConnectOptions struct {
@@ -116,6 +119,9 @@ type ReconfigureOptions struct {
 	// OfflineLicense is a raw PEM encoded license for the cluster being reconfigured.
 	// Offline installers can't reach the licensor, so the license is supplied by the user.
 	OfflineLicense string `json:"offlineLicense,omitempty"`
+	// ConfigSyncerLicense is a raw PEM encoded config-syncer license for the cluster being reconfigured.
+	// It is optional; OfflineLicense does not cover config-syncer.
+	ConfigSyncerLicense string `json:"configSyncerLicense,omitempty"`
 }
 
 type RemovalOptions struct {
